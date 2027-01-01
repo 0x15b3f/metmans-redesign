@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://0x15b3f.github.io/metmans-redesign/sitemap.xml
