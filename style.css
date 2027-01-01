@@ -303,6 +303,17 @@ ul{margin:0;padding:0;list-style:none}
 .skip:focus{inset-inline-start:16px;top:12px;background:#fff;padding:10px 16px;border-radius:8px;z-index:99}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
 
+/* ---------- proposal notice ---------- */
+.notice{background:var(--gold-100);border-bottom:1px solid #E9D6B0;color:#6B5312;font-size:13px;line-height:1.7}
+.notice .container{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:9px 24px}
+.notice__icon{display:inline-flex;color:var(--gold-600);flex:0 0 auto}
+.notice__text b{color:#54400D}
+.notice__link{margin-inline-start:auto;color:var(--gold-600);font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.notice__link:hover{color:var(--navy)}
+.footer__disclaimer{background:rgba(185,133,24,.1);border:1px solid rgba(185,133,24,.32);border-radius:10px;padding:13px 16px;font-size:13px;color:#D6C6A2;margin-bottom:18px;line-height:1.8}
+.footer__disclaimer b{color:#F1E2BE}
+.footer__disclaimer a{color:var(--gold-300);text-decoration:underline;text-underline-offset:3px;margin-inline-start:6px}
+
 /* ---------- responsive ---------- */
 @media (max-width:1080px){
   .about{grid-template-columns:1fr;gap:40px}
@@ -331,6 +342,9 @@ ul{margin:0;padding:0;list-style:none}
   body{font-size:16px}
   .hero::before{background:linear-gradient(to bottom,rgba(9,22,44,.95) 0%,rgba(9,22,44,.93) 55%,rgba(9,22,44,.88) 100%)}
   .brand__sub{display:none}
+  .notice{font-size:12px}
+  .notice .container{padding:8px 18px;gap:7px}
+  .notice__link{margin-inline-start:0}
   .container{padding:0 18px}
   .brand__name{font-size:16px}
   .brand__sub{font-size:11.5px}
